@@ -2,7 +2,7 @@
 
 A comprehensive SSH log analysis project that provides insights into SSH authentication attempts, connection patterns, and security metrics through **SPLUNK**.
 
-## 📋 Project Overview
+##  Project Overview
 
 This project analyzes SSH (Secure Shell) logs to identify patterns, security threats, and system access trends. It includes log data, visualization dashboards, and analysis reports to help monitor SSH activities on your systems.
 
